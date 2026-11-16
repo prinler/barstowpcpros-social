@@ -9,3 +9,5 @@ Append one row per scheduled post. Read this before planning so topics don't rep
 | 2026-11-05 | Scam alert: "They're not calling from Microsoft" | households | scam (light) | posts/2026-11/2026-11-05-scam-alert.png | FB, IG, GBP |
 | 2026-11-10 | Home Wi-Fi tip: "Wi-Fi keeps dropping? Try these three things first" | households | intro (dark) | posts/2026-11/2026-11-10-wifi-dropping.png | FB, IG, GBP |
 | 2026-11-12 | Google Business Profile tip: "Closed for the holidays? Tell Google." (special hours) | small businesses | scam (light) | posts/2026-11/2026-11-12-holiday-hours-google.png | FB, IG, GBP |
+| 2026-11-17 | Holiday tech check: "Home for the holidays? Check their tech." (updates, backups, passwords, scam reminder) | households | intro (dark) + checklist card | posts/2026-11/2026-11-17-holiday-tech-check.png | FB, IG, GBP |
+| 2026-11-19 | Practical AI: "Job notes in. Estimate draft out." (you review, you approve) | small businesses | scam (light) + notes→draft cards | posts/2026-11/2026-11-19-ai-estimate-draft.png | FB, IG, GBP |
